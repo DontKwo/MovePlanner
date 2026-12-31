@@ -1,0 +1,17 @@
+[project]
+frameworks = ["web"]
+id_pattern = "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$"
+
+[tests]
+evidence = "tests/ui_evidence.json"
+
+[waivers]
+"confirm.cancel" = "Shared ConfirmDialog primitive tested via Preset Reset confirmation"
+"confirm.accept" = "Shared ConfirmDialog primitive tested via Preset Reset confirmation"
+"dialog.close" = "Shared MaskRevealDialog close control tested via modal dismissal"
+"more.toggle" = "Shared MoreOptionsMenu disclosure tested via workbench toolbar"
+"numeric.input" = "Shared NumericField primitive inside dynamic scenario editor tables"
+"dropzone.file_input" = "Shared StyledFilePicker primitive for scenario JSON/CSV import"
+"main.toggle_theme" = "Shared ThemeToggle helper; app binds header.theme_toggle directly"
+"app.quit" = "Rendered only inside native Tauri desktop runtime"
+"move.export_btn" = "Native report file export enabled cleanly in Tauri and browser download"

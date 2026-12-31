@@ -1,0 +1,2014 @@
+{
+  "run_id": "playwright-1798527594",
+  "framework": "web",
+  "commit": "head",
+  "interactions": [
+    {
+      "control_id": "header.theme_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 1,
+      "screen_state_id": "plans",
+      "source_hash": "9d550093b44fbe98"
+    },
+    {
+      "control_id": "header.theme_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 2,
+      "screen_state_id": "plans",
+      "source_hash": "9d550093b44fbe98"
+    },
+    {
+      "control_id": "header.preset_select",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 3,
+      "screen_state_id": "plans",
+      "source_hash": "4eea983d3b27e537"
+    },
+    {
+      "control_id": "plans.select_row",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 4,
+      "screen_state_id": "plans",
+      "source_hash": "9dd128a47939aad8"
+    },
+    {
+      "control_id": "plans.toggle_pruned",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 5,
+      "screen_state_id": "plans",
+      "source_hash": "1d53e4c0b8c5b7d5"
+    },
+    {
+      "control_id": "header.preset_select",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 6,
+      "screen_state_id": "plans",
+      "source_hash": "4eea983d3b27e537"
+    },
+    {
+      "control_id": "header.recalculate",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 7,
+      "screen_state_id": "plans",
+      "source_hash": "367b2ba4b0ea7f38"
+    },
+    {
+      "control_id": "header.theme_toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 8,
+      "screen_state_id": "plans",
+      "source_hash": "9d550093b44fbe98"
+    },
+    {
+      "control_id": "more.export_md",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 9,
+      "screen_state_id": "plans",
+      "source_hash": "c42e0fd9f04e67ff"
+    },
+    {
+      "control_id": "more.reset_preset",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 10,
+      "screen_state_id": "plans",
+      "source_hash": "c8078e93c7e13767"
+    },
+    {
+      "control_id": "nav.plans",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 11,
+      "screen_state_id": "plans",
+      "source_hash": "78cb2742d8181e0f"
+    },
+    {
+      "control_id": "nav.scenario",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 12,
+      "screen_state_id": "plans",
+      "source_hash": "2376366fcce15100"
+    },
+    {
+      "control_id": "nav.inventory",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 13,
+      "screen_state_id": "plans",
+      "source_hash": "ae07792bfdd3d0eb"
+    },
+    {
+      "control_id": "nav.sensitivity",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 14,
+      "screen_state_id": "plans",
+      "source_hash": "c04905aed9146b0e"
+    },
+    {
+      "control_id": "plans.select_row",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 15,
+      "screen_state_id": "plans",
+      "source_hash": "9dd128a47939aad8"
+    },
+    {
+      "control_id": "plans.toggle_pruned",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 16,
+      "screen_state_id": "plans",
+      "source_hash": "1d53e4c0b8c5b7d5"
+    },
+    {
+      "control_id": "nav.scenario",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 17,
+      "screen_state_id": "scenario",
+      "source_hash": "2376366fcce15100"
+    },
+    {
+      "control_id": "scenario.traveler_name",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 18,
+      "screen_state_id": "scenario",
+      "source_hash": "024f32a05b8519ed"
+    },
+    {
+      "control_id": "scenario.traveler_truck",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 19,
+      "screen_state_id": "scenario",
+      "source_hash": "2b69776924b1fcd0"
+    },
+    {
+      "control_id": "scenario.add_traveler",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 20,
+      "screen_state_id": "scenario",
+      "source_hash": "e8d2c730251e3837"
+    },
+    {
+      "control_id": "scenario.traveler_remove",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 21,
+      "screen_state_id": "scenario",
+      "source_hash": "0edaa7b89c2f9a98"
+    },
+    {
+      "control_id": "scenario.vehicle_fate",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 22,
+      "screen_state_id": "scenario",
+      "source_hash": "4371aa843abcb857"
+    },
+    {
+      "control_id": "scenario.add_traveler",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 23,
+      "screen_state_id": "scenario",
+      "source_hash": "e8d2c730251e3837"
+    },
+    {
+      "control_id": "scenario.traveler_name",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 24,
+      "screen_state_id": "scenario",
+      "source_hash": "024f32a05b8519ed"
+    },
+    {
+      "control_id": "scenario.traveler_truck",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 25,
+      "screen_state_id": "scenario",
+      "source_hash": "2b69776924b1fcd0"
+    },
+    {
+      "control_id": "scenario.traveler_remove",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 26,
+      "screen_state_id": "scenario",
+      "source_hash": "0edaa7b89c2f9a98"
+    },
+    {
+      "control_id": "scenario.vehicle_fate",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 27,
+      "screen_state_id": "scenario",
+      "source_hash": "4371aa843abcb857"
+    },
+    {
+      "control_id": "nav.inventory",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 28,
+      "screen_state_id": "inventory",
+      "source_hash": "ae07792bfdd3d0eb"
+    },
+    {
+      "control_id": "inventory.item_name",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 29,
+      "screen_state_id": "inventory",
+      "source_hash": "74c712de8dff6f7f"
+    },
+    {
+      "control_id": "inventory.item_decision",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 30,
+      "screen_state_id": "inventory",
+      "source_hash": "2e082bf543455c0a"
+    },
+    {
+      "control_id": "inventory.add_item",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 31,
+      "screen_state_id": "inventory",
+      "source_hash": "e50df61ed846da72"
+    },
+    {
+      "control_id": "inventory.item_remove",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 32,
+      "screen_state_id": "inventory",
+      "source_hash": "263b9d92cee3dd7d"
+    },
+    {
+      "control_id": "inventory.add_item",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 33,
+      "screen_state_id": "inventory",
+      "source_hash": "e50df61ed846da72"
+    },
+    {
+      "control_id": "inventory.item_name",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 34,
+      "screen_state_id": "inventory",
+      "source_hash": "74c712de8dff6f7f"
+    },
+    {
+      "control_id": "inventory.item_decision",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 35,
+      "screen_state_id": "inventory",
+      "source_hash": "2e082bf543455c0a"
+    },
+    {
+      "control_id": "inventory.item_remove",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 36,
+      "screen_state_id": "inventory",
+      "source_hash": "263b9d92cee3dd7d"
+    },
+    {
+      "control_id": "nav.sensitivity",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 37,
+      "screen_state_id": "sensitivity",
+      "source_hash": "c04905aed9146b0e"
+    },
+    {
+      "control_id": "more.toggle",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 38,
+      "screen_state_id": "sensitivity",
+      "source_hash": "c83363f69dc885bf"
+    },
+    {
+      "control_id": "more.export_md",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 39,
+      "screen_state_id": "sensitivity",
+      "source_hash": "c42e0fd9f04e67ff"
+    },
+    {
+      "control_id": "more.reset_preset",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 40,
+      "screen_state_id": "sensitivity",
+      "source_hash": "c8078e93c7e13767"
+    },
+    {
+      "control_id": "confirm.accept",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 41,
+      "screen_state_id": "sensitivity",
+      "source_hash": "059b447d812e3265"
+    },
+    {
+      "control_id": "header.recalculate",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 42,
+      "screen_state_id": "sensitivity",
+      "source_hash": "367b2ba4b0ea7f38"
+    },
+    {
+      "control_id": "nav.plans",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_gui.py::test_full_ui_matrix_and_controls",
+      "sequence_number": 43,
+      "screen_state_id": "plans",
+      "source_hash": "78cb2742d8181e0f"
+    },
+    {
+      "control_id": "review.outreach_jump",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "5ea52ded7d27a289",
+      "sequence_number": 44
+    },
+    {
+      "control_id": "review.compare_jump",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "68d723ad5bad8b1e",
+      "sequence_number": 45
+    },
+    {
+      "control_id": "review.cancel",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "e541d71120e460d0",
+      "sequence_number": 46
+    },
+    {
+      "control_id": "review.save",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "f4ac928dfdb553f0",
+      "sequence_number": 47
+    },
+    {
+      "control_id": "review.save",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "f4ac928dfdb553f0",
+      "sequence_number": 48
+    },
+    {
+      "control_id": "review.cancel",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "e541d71120e460d0",
+      "sequence_number": 49
+    },
+    {
+      "control_id": "review.drafts",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "bc46f9e429d907ce",
+      "sequence_number": 50
+    },
+    {
+      "control_id": "review.done",
+      "input_kind": "mouse",
+      "trusted": true,
+      "control_state": "disabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "b9086c8fc34c027a",
+      "sequence_number": 51
+    },
+    {
+      "control_id": "review.drafts",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "bc46f9e429d907ce",
+      "sequence_number": 52
+    },
+    {
+      "control_id": "review.done",
+      "input_kind": "keyboard",
+      "trusted": true,
+      "control_state": "enabled",
+      "test_node_id": "tests/ui/test_review.py::test_review_round_trip",
+      "screen_state_id": "research",
+      "source_hash": "b9086c8fc34c027a",
+      "sequence_number": 53
+    }
+  ],
+  "cases": [
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_pair",
+      "sequence": [
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.compare_jump",
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.outreach_jump",
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.save",
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.cancel",
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.compare_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.compare_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.compare_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.compare_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.compare_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.outreach_jump",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.save",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.save",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.save",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.save",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.save",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.cancel",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.cancel",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.cancel",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.cancel",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.cancel",
+        "review.done"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.done",
+        "review.compare_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.done",
+        "review.outreach_jump"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.done",
+        "review.save"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.done",
+        "review.cancel"
+      ],
+      "passed": true
+    },
+    {
+      "context_id": "review",
+      "case_kind": "ordered_triple",
+      "sequence": [
+        "review.done",
+        "review.done",
+        "review.done"
+      ],
+      "passed": true
+    }
+  ]
+}

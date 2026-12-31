@@ -1,0 +1,21 @@
+[
+  {
+    "id": "sample-freight-initial",
+    "provider_id": "sample-freight",
+    "channel": "form",
+    "destination": "https://sample-freight.example/request-quote",
+    "contact_source": "https://sample-freight.example/service",
+    "message_field": "Quote details",
+    "fields": {"Origin city": "Sample City, CO", "Destination city": "Example City, IL"},
+    "message": "Could you quote door-to-door transport for two rooms of household goods? Please itemize liftgate, residential delivery, fuel, valuation and taxes. Is delivery by June 12 available?"
+  },
+  {
+    "id": "sample-local-initial",
+    "provider_id": "sample-local",
+    "channel": "email",
+    "destination": "quotes@sample-local.example",
+    "contact_source": "https://sample-local.example/contact",
+    "subject": "Written quote for a two-room move",
+    "message": "Thanks for the estimate. Please confirm the fuel surcharge, any accessorial fees, and the quote's all-in total in writing."
+  }
+]

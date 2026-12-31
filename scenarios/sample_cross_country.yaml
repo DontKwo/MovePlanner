@@ -1,0 +1,394 @@
+id: sample_cross_country
+name: Cross-Country Two-Vehicle Relocation
+description: Synthetic 2,120-mile corridor with two travelers, two existing vehicles, replacement option, container vs box truck, and cargo optimization.
+dates:
+  earliest_departure: "2026-06-01"
+  latest_arrival: "2026-06-06"
+  max_trip_days: 6
+  cargo_deadline: "2026-06-15"
+  second_car_grace_days: 3
+  holidays: []
+travelers:
+  - id: driver_one
+    name: Traveler A
+    max_drive_h_per_day: 11.0
+    max_solo_drive_h_per_day: 11.0
+    can_drive_truck: true
+    age_under_25: false
+    solo_driving_penalty_usd: 0.0
+    require_solo_margin: false
+    min_savings_usd: 0.0
+    min_savings_frac: 0.0
+  - id: driver_two
+    name: Traveler B
+    max_drive_h_per_day: 11.0
+    max_solo_drive_h_per_day: 8.0
+    can_drive_truck: false
+    age_under_25: false
+    solo_driving_penalty_usd: 0.0
+    require_solo_margin: true
+    min_savings_usd: 600.0
+    min_savings_frac: 0.10
+trip:
+  buffer_days_required: 1
+  moving_speed_car_mph: 62.0
+  moving_speed_towing_mph: 54.0
+  moving_speed_truck_mph: 56.0
+  stop_overhead_frac: 0.14
+  food_incremental_usd_per_person_day: 40.0
+cargo:
+  inventory_margin_frac: 0.15
+  packing_efficiency: 0.88
+  packing_supplies_usd: 140.0
+  ship_lead_days: 2
+  bulky_threshold_cuft: 20.0
+  default_car_cargo_lb: 700.0
+furniture:
+  dest_sales_tax_frac: 0.10
+  replace_hassle_usd_per_row: 25.0
+risk:
+  snow_aversion_usd: 180.0
+  chain_aversion_usd: 120.0
+  high_mile_aversion_usd: 0.08
+vehicles:
+  - id: utility_suv
+    name: Utility SUV (Legacy)
+    fuel: premium
+    mpg_hwy: 22.0
+    mpg_towing_light: 15.0
+    mpg_towing_heavy: 12.0
+    cargo_cuft_solo: 44.0
+    cargo_cuft_shared: 36.0
+    cargo_lb: 850.0
+    curb_lb: 4800.0
+    tow_rating_lb: 6000.0
+    tongue_limit_lb: 600.0
+    has_hitch: true
+    hitch_install_usd: 0.0
+    chain_fwd_avg: false
+    allowed_fates: ["drive", "tow", "ship_open", "ship_enclosed", "sell_at_origin"]
+    condition_risk_trip: 0.05
+    breakdown_cost_usd: 900.0
+    origin_sale_usd:
+      v: 9200.0
+      lo: 10200.0
+      hi: 8300.0
+    dest_sale_usd:
+      v: 10100.0
+      lo: 11200.0
+      hi: 9200.0
+    dest_registration_usd: 240.0
+    replacement: null
+  - id: awd_wagon
+    name: AWD Wagon
+    fuel: regular
+    mpg_hwy: 28.0
+    mpg_towing_light: 20.0
+    mpg_towing_heavy: 16.0
+    cargo_cuft_solo: 38.0
+    cargo_cuft_shared: 30.0
+    cargo_lb: 800.0
+    curb_lb: 3550.0
+    tow_rating_lb: 1500.0
+    tongue_limit_lb: 200.0
+    has_hitch: false
+    hitch_install_usd: 380.0
+    chain_fwd_avg: false
+    allowed_fates: ["drive", "tow", "ship_open", "ship_enclosed"]
+    condition_risk_trip: 0.01
+    breakdown_cost_usd: 400.0
+    origin_sale_usd: 0.0
+    dest_sale_usd: 0.0
+    dest_registration_usd: 210.0
+    replacement: null
+  - id: hybrid_sedan
+    name: Hybrid Replacement Sedan
+    fuel: regular
+    mpg_hwy: 38.0
+    mpg_towing_light: 0.0
+    mpg_towing_heavy: 0.0
+    cargo_cuft_solo: 22.0
+    cargo_cuft_shared: 18.0
+    cargo_lb: 650.0
+    curb_lb: 3900.0
+    tow_rating_lb: 0.0
+    tongue_limit_lb: 0.0
+    has_hitch: false
+    hitch_install_usd: 0.0
+    chain_fwd_avg: true
+    allowed_fates: ["buy_at_dest", "drive", "tow", "ship_open"]
+    condition_risk_trip: 0.005
+    breakdown_cost_usd: 0.0
+    origin_sale_usd: 0.0
+    dest_sale_usd: 0.0
+    dest_registration_usd: 0.0
+    replacement:
+      price_usd: 31000.0
+      origin_discount_frac: 0.03
+      origin_tax_frac: 0.0625
+      dest_tax_frac: 0.102
+      dest_use_tax_credit: true
+      origin_extra_fees_usd: 220.0
+      depends_on_selling_vehicle: utility_suv
+      effort_points: 2.0
+market:
+  default_fuel_region: SOUTH
+  shuttle_vehicle_id: awd_wagon
+  fuel_usd_per_gal:
+    SOUTH:
+      v: [2.85, 3.35, 3.55]
+      lo: [2.55, 3.05, 3.25]
+      hi: [3.25, 3.80, 4.05]
+    MID:
+      v: [3.10, 3.60, 3.70]
+      lo: [2.80, 3.30, 3.40]
+      hi: [3.55, 4.05, 4.20]
+    WEST:
+      v: [4.15, 4.65, 4.75]
+      lo: [3.85, 4.30, 4.40]
+      hi: [4.75, 5.25, 5.40]
+  flight:
+    fare_usd:
+      v: 290.0
+      lo: 220.0
+      hi: 410.0
+    dest_ground_usd: 85.0
+    travel_day_food_usd: 35.0
+    bag_fees_usd: [35.0, 45.0]
+    bag_cuft: 4.0
+    bag_lb: 50.0
+  hotel:
+    per_night_usd:
+      v: 145.0
+      lo: 115.0
+      hi: 195.0
+  rideshare:
+    no_car_usd_per_day: 70.0
+    one_car_usd_per_day: 35.0
+  chains:
+    truck_usd: 120.0
+    towing_extra_usd: 80.0
+  roof_box:
+    cuft: 14.0
+    max_cargo_lb: 110.0
+    net_usd: 160.0
+    mpg_penalty_frac: 0.08
+  distances_mi:
+    "hub_alpha-origin": 180.0
+  routes:
+    - id: southern_corridor
+      name: Southern Corridor (Low Snow)
+      family: south
+      miles: 2120.0
+      tolls_usd: 18.0
+      hassle_usd: 20.0
+      snow_delay_p: 0.01
+      snow_drive_p: 0.02
+      chain_p_tow: 0.0
+      chain_p_awd: 0.0
+      mi_above_5000ft: 40.0
+      segments:
+        - { region: SOUTH, miles: 720.0 }
+        - { region: MID, miles: 960.0 }
+        - { region: WEST, miles: 440.0 }
+    - id: mountain_corridor
+      name: Mountain Pass Corridor (Shorter)
+      family: north
+      miles: 1980.0
+      tolls_usd: 10.0
+      hassle_usd: 65.0
+      snow_delay_p: 0.09
+      snow_drive_p: 0.14
+      chain_p_tow: 0.18
+      chain_p_awd: 0.04
+      mi_above_5000ft: 340.0
+      segments:
+        - { region: SOUTH, miles: 540.0 }
+        - { region: MID, miles: 920.0 }
+        - { region: WEST, miles: 520.0 }
+  staging:
+    - id: origin_pack
+      name: Direct Origin Pack
+      location: origin
+      dispatch_origin: origin
+      truck_only: false
+      extra_truck_miles: 0.0
+      extra_days: 0
+      permission_risk: 0.0
+      refusal_fallback_usd: 0.0
+      route_delta_mi: {}
+      extra_cost_usd: 0.0
+      flight_delta_usd: 0.0
+      note: ""
+    - id: hub_alpha_drop
+      name: Consolidation Hub Alpha
+      location: hub_alpha
+      dispatch_origin: hub_alpha
+      truck_only: false
+      extra_truck_miles: 35.0
+      extra_days: 1
+      permission_risk: 0.10
+      refusal_fallback_usd: 240.0
+      route_delta_mi:
+        south: -80.0
+        north: -40.0
+      extra_cost_usd: 0.0
+      flight_delta_usd: 0.0
+      note: Consolidated at Hub Alpha.
+  staging_haul:
+    car_load_cuft: 25.0
+    extra_run_hassle_usd: 25.0
+    local_truck_usd: 160.0
+    local_truck_mpg: 11.0
+    local_truck_mile_usd: 0.79
+  trucks:
+    - id: truck_15
+      name: 15 ft Box Truck
+      company: fleet_a
+      cuft: 760.0
+      payload_lb: 4300.0
+      mpg: 10.5
+      mpg_towing: 8.0
+      fuel: regular
+      price_usd:
+        v: 2350.0
+        lo: 1950.0
+        hi: 2950.0
+      price_by_origin:
+        origin: 2350.0
+        hub_alpha: 2150.0
+      tax_frac: 0.0825
+      included_miles: 2400.0
+      extra_mile_usd: 0.60
+      fees_usd: 65.0
+      damage_cover_usd: 110.0
+      min_age: 18
+      age_fee_usd: 0.0
+      can_tow: true
+      tow_limit_lb: 6000.0
+  tow_gear:
+    - id: dolly
+      name: Two-Wheel Tow Dolly
+      company: fleet_a
+      max_car_lb: 4000.0
+      empty_lb: 750.0
+      price_usd: 210.0
+      tax_frac: 0.0825
+      truck_required: true
+      towed_car_cargo_cuft: 18.0
+  trailers:
+    - id: trailer_5x8
+      name: 5x8 Enclosed Trailer
+      company: fleet_a
+      cuft: 140.0
+      payload_lb: 1800.0
+      empty_lb: 900.0
+      tongue_frac: 0.12
+      price_usd: 640.0
+      tax_frac: 0.0825
+  small_services:
+    - id: parcel_box
+      name: Ground Parcel Box
+      unit_usd: 28.0
+      unit_cuft: 3.0
+      unit_lb: 45.0
+      transit_business_days: 4.0
+  cargo_services:
+    - id: pod_container
+      name: Portable Container
+      unit_cuft: 250.0
+      unit_lb: 2200.0
+      unit_usd:
+        v: 1480.0
+        lo: 1290.0
+        hi: 1790.0
+      fixed_usd: 390.0
+      min_units: 1
+      max_units: 3
+      transit_business_days: 8.0
+      price_by_origin:
+        origin: 1480.0
+        hub_alpha: 1320.0
+      rigid: true
+      bulky_ok: true
+      effort_points: 2.0
+    - id: full_service
+      name: Full Service Mover
+      unit_cuft: 400.0
+      unit_lb: 4000.0
+      unit_usd: 1800.0
+      fixed_usd: 950.0
+      min_units: 1
+      max_units: 2
+      transit_business_days: 10.0
+      rigid: false
+      bulky_ok: true
+      effort_points: 1.0
+  car_ship:
+    open_usd:
+      v: 1350.0
+      lo: 1120.0
+      hi: 1650.0
+    enclosed_usd:
+      v: 1890.0
+      lo: 1590.0
+      hi: 2290.0
+    second_car_discount_usd: 150.0
+    ship_lead_days: 3
+    pickup_window_days: 2
+    transit_days: 7
+    items_cuft: 10.0
+    items_lb: 100.0
+inventory:
+  - id: books_media
+    name: Books and Workstation Gear
+    qty: 1
+    cuft_each: 22.0
+    lb_each: 280.0
+    essential: true
+    fragile: false
+    decision: take
+    location: origin
+    replace_new_usd: 0.0
+    replace_used_usd: 0.0
+    resale_usd: 0.0
+    p_sell: 0.0
+  - id: desk_frame
+    name: Standing Desk Frame
+    qty: 1
+    cuft_each: 18.0
+    lb_each: 95.0
+    essential: false
+    fragile: true
+    decision: take
+    location: hub_alpha
+    replace_new_usd: 0.0
+    replace_used_usd: 0.0
+    resale_usd: 0.0
+    p_sell: 0.0
+  - id: mattress_queen
+    name: Queen Mattress Set
+    qty: 1
+    cuft_each: 48.0
+    lb_each: 110.0
+    essential: false
+    fragile: false
+    decision: optimize
+    location: hub_alpha
+    replace_new_usd: 980.0
+    replace_used_usd: 480.0
+    resale_usd: 160.0
+    p_sell: 0.6
+  - id: sectional_sofa
+    name: Compact Sofa
+    qty: 1
+    cuft_each: 62.0
+    lb_each: 140.0
+    essential: false
+    fragile: false
+    decision: optimize
+    location: origin
+    replace_new_usd: 1200.0
+    replace_used_usd: 550.0
+    resale_usd: 250.0
+    p_sell: 0.7

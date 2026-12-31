@@ -1,0 +1,30 @@
+{
+  "name": "moveplanner-ui",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dontkwo/astryx-ui": "file:../packages/astryx-ui",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@stylexjs/babel-plugin": "^0.19.2",
+    "@stylexjs/unplugin": "^0.19.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^4.1.12"
+  }
+}

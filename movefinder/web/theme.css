@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light dark;
+  --canvas: light-dark(#f3f6fa, #151b23);
+  --surface: light-dark(#fff, #1b2430);
+  --ink: light-dark(#182334, #edf1f8);
+  --subtle: light-dark(#47566d, #b1bfd3);
+  --line: light-dark(#a2afc2, #67758a);
+  --accent: light-dark(#14468c, #b3d0ff);
+  --action: light-dark(#164887, #a4c8ff);
+  --action-ink: light-dark(#fff, #122642);
+  --flag: light-dark(#812628, #ffbab8);
+  --scrim: rgb(10 20 40 / .55);
+  --ctl-min: 46px;
+  --type-base: 100%/1.5 system-ui, sans-serif;
+  --workspace-width: 86rem;
+  --heading-size: clamp(1.65rem, 4vw, 2.5rem);
+  --panel-pad: clamp(1rem, 2.5vw, 1.75rem);
+  --control-pad: .55rem .75rem;
+  --radius: 6px;
+  --border: 1px solid var(--line);
+  --focus: 2px solid var(--accent);
+  --focus-gap: 3px;
+}

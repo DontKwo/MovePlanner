@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MovePlanner Review</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="review.css">
+  <script type="module" src="review.js"></script>
+</head>
+<body>
+  <main>
+    <header class="heading">
+      <div>
+        <p class="product">MovePlanner</p>
+        <h1 id="case-name">Move review</h1>
+        <p id="route"></p>
+      </div>
+      <button id="review.done" data-testid="review.done" type="button" disabled>Done &amp; close</button>
+    </header>
+    <nav id="review-nav" aria-label="Review sections" hidden>
+      <a class="external" data-testid="review.compare_jump" href="#research-title">Compare quotes</a>
+      <a class="external" data-testid="review.outreach_jump" href="#outreach-title">Review requests</a>
+    </nav>
+    <p id="notice" role="status">Loading your saved research.</p>
+    <div id="workspace" class="workspace" hidden>
+      <section aria-labelledby="research-title">
+        <h2 id="research-title">Quote comparison</h2>
+        <p id="scope"></p>
+        <p id="as-of" class="subtle"></p>
+        <div id="quotes"></div>
+        <details>
+          <summary>Search coverage <span id="coverage-count"></span></summary>
+          <ul id="coverage"></ul>
+        </details>
+      </section>
+      <section aria-labelledby="outreach-title">
+        <h2 id="outreach-title">Quote requests</h2>
+        <p id="chat-status" class="subtle"></p>
+        <label id="draft-picker" hidden>Request <select id="review.drafts" data-testid="review.drafts"></select></label>
+        <div id="draft"></div>
+      </section>
+    </div>
+    <dialog class="ui-focus-scrim" aria-labelledby="edit-title" id="editor">
+      <section>
+        <h2 id="edit-title">Edit request</h2>
+        <p>Saving changes clears any prior approval.</p>
+        <div id="edit-fields"></div>
+        <div class="actions">
+          <button type="button" id="review.save" data-testid="review.save" class="primary">Save request</button>
+          <button type="button" id="review.cancel" data-testid="review.cancel">Cancel</button>
+        </div>
+        <p id="edit-error" role="alert"></p>
+      </section>
+    </dialog>
+  </main>
+</body>
+</html>

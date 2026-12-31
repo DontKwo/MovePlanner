@@ -1,0 +1,117 @@
+name: Verify MovePlanner
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  lint:
+    uses: DontKwo/ai-dev-tools/.github/workflows/reusable-lint.yml@main
+
+  verify:
+    name: Agent workflow and planner (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install Linux Tauri libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev librsvg2-dev pkg-config
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: ui/package-lock.json
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - uses: mozilla-actions/sccache-action@v0.0.11
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: wasm-pack
+      - name: Build WASM package
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: wasm-pack build crates/moveplanner-wasm --target web --out-dir ../../target/wasm-pkg
+      - name: Build and test the planner frontend
+        working-directory: ui
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - name: Build and test the Rust workspace
+        env:
+          RUSTC_WRAPPER: sccache
+          SCCACHE_GHA_ENABLED: "true"
+        run: |
+          cargo test --workspace --release --locked
+          cargo build --workspace --release --locked --bins
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.12"
+          enable-cache: true
+      - name: Cache Playwright browsers
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            ~/AppData/Local/ms-playwright
+          key: pw-${{ runner.os }}-chromium
+      - name: Install browser for UI tests
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+        run: uv run --no-project --with playwright playwright install --with-deps chromium
+      - name: Install Playwright OS deps on Linux cache hit
+        if: runner.os == 'Linux' && steps.pw-cache.outputs.cache-hit == 'true'
+        run: uv run --no-project --with playwright playwright install-deps chromium
+      - name: Verify native binaries and browser workflows
+        shell: bash
+        run: |
+          suffix=""
+          if [[ "$RUNNER_OS" == Windows ]]; then suffix=".exe"; fi
+          export MOVEPLANNER_CLI="./target/release/moveplanner-cli$suffix"
+          "$MOVEPLANNER_CLI" --self-test
+          "./target/release/MovePlanner$suffix" --self-test
+          uv run --no-project --with pytest --with playwright python -m pytest tests/test_movefinder.py tests/ui
+      - name: Audit UI interaction evidence
+        if: runner.os == 'Linux'
+        run: |
+          git clone --depth 1 https://github.com/DontKwo/ai-dev-tools.git "${{ runner.temp }}/ai-dev-tools"
+          PYTHONPATH="${{ runner.temp }}/ai-dev-tools/src" uv run --no-project python -m adt.linter.ui_audit audit .
+
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [rust, javascript-typescript, python]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"

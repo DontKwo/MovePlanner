@@ -1,0 +1,71 @@
+{
+  "brief": {
+    "name": "Synthetic two-room move",
+    "origin": "Sample City, CO",
+    "destination": "Example City, IL",
+    "scope": "Two rooms of household goods, door to door, no packing or storage.",
+    "pickup_not_before": "2099-06-01",
+    "delivery_not_after": "2099-06-12",
+    "max_total_cents": 350000
+  },
+  "coverage": [
+    {
+      "source": {"url": "https://sample-container.example/route", "checked_on": "2099-05-10", "note": "Synthetic route and container sizing fixture."},
+      "status": "checked"
+    },
+    {
+      "source": {"url": "https://sample-freight.example/service", "checked_on": "2099-05-10", "note": "Synthetic freight quote required for this route."},
+      "status": "awaiting_quote"
+    },
+    {
+      "source": {"url": "https://sample-directory.example/results", "checked_on": "2099-05-10", "note": "Synthetic example of an unavailable source."},
+      "status": "blocked"
+    }
+  ],
+  "providers": [
+    {
+      "id": "sample-container",
+      "name": "Sample Container Service",
+      "mode": "container",
+      "role": "carrier",
+      "source": {"url": "https://sample-container.example/route", "checked_on": "2099-05-10", "note": "Synthetic example of confirmed route and direct provider."},
+      "service_verified": true,
+      "quote": {
+        "kind": "written_binding",
+        "source": {"url": "https://sample-container.example/quotes", "checked_on": "2099-05-10", "note": "Synthetic written, binding quote; all five line categories confirmed."},
+        "scope_confirmed": true,
+        "valid_through": "2099-05-25",
+        "pickup_on": "2099-06-02",
+        "delivery_by": "2099-06-11",
+        "currency": "USD",
+        "costs": {"transport": 245000, "services": 15000, "fees": 10000, "valuation": 0, "tax": 10000}
+      }
+    },
+    {
+      "id": "sample-freight",
+      "name": "Sample Freight Service",
+      "mode": "freight",
+      "role": "carrier",
+      "source": {"url": "https://sample-freight.example/service", "checked_on": "2099-05-10", "note": "Synthetic freight service; delivery details not confirmed."},
+      "service_verified": false
+    },
+    {
+      "id": "sample-local",
+      "name": "Sample Moving Company",
+      "mode": "full_service",
+      "role": "carrier",
+      "source": {"url": "https://sample-local.example/route", "checked_on": "2099-05-10", "note": "Synthetic route with a written estimate."},
+      "service_verified": true,
+      "quote": {
+        "kind": "written_nonbinding",
+        "source": {"url": "https://sample-local.example/quote", "checked_on": "2099-05-10", "note": "Synthetic nonbinding quote with fuel surcharge missing."},
+        "scope_confirmed": true,
+        "valid_through": "2099-05-25",
+        "pickup_on": "2099-06-01",
+        "delivery_by": "2099-06-10",
+        "currency": "USD",
+        "costs": {"transport": 190000, "services": 5000, "valuation": 0, "tax": 0}
+      }
+    }
+  ]
+}

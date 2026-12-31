@@ -1,0 +1,15 @@
+[package]
+name = "moveplanner-cli"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Command-line runner and batch scenario solver for MovePlanner."
+
+[[bin]]
+name = "moveplanner-cli"
+path = "src/main.rs"
+
+[dependencies]
+chrono = "0.4"
+moveplanner-core = { path = "../moveplanner-core" }
+serde_json = "1"
